@@ -33,35 +33,22 @@
       };
     </script>
 
-    
-    <!-- This part restart counter of cards to start at n+1 -->
-    <style>
-      /* body.number-title
-      {
-      counter-reset: temaCounter 1 subsectioncounter ;
-      } */
-      body.fondo-body{
-        counter-reset: temaCounter 2 sectionCounter EjercicioResueltoCounter 1;
-        
-      }
+     <!-- This part restart counter of cards to start at n+1 -->
+<style>
+  /* Numeración correspondiente al segundo parcial. */
+  body.fondo-body {
+    counter-reset: temaCounter 2 sectionCounter 0;
+  }
 
-      /* h1.page-number-title
-      {
-      counter-reset: sectionCounter 0;
-      }  */
+  h1.tema-number-title {
+    counter-reset: sectionCounter 0;
+  }
 
-      h1.tema-number-title
-          {
-          counter-reset: sectionCounter 2;
-          } 
+  h1.number-title {
+    counter-reset: subsectionCounter 0;
+  }
+</style>
 
-      h1.number-title
-      {
-      counter-reset: subsectionCounter;
-      /* counter-reset: subsectionCounter; */
-      }
-
-    </style>
     <!-- CSS -->
 
     <link rel="stylesheet" , href="../style.css" />
